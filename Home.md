@@ -13,8 +13,8 @@ mkdir working_wts
 cd working_wts
 ```
 
-Now, for usage on Android: [Android Usage](../Android-Usage)
+Now, for usage on Android: [Android Usage](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/Android-Usage)
 
-For usage on iPhone: [iPhone Usage](../iPhone-Usage)
+For usage on iPhone: [iPhone Usage](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/iPhone-Usage)
 
-If you want to customize the result HTML: [Result HTML Customization](../Result-HTML-Customization)
+If you want to customize the result HTML: [Result HTML Customization](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/Result-HTML-Customization)
