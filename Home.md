@@ -17,4 +17,4 @@ Now, for usage on Android: [Android Usage](https://github.com/KnugiHK/Whatsapp-C
 
 For usage on iPhone: [iPhone Usage](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/iPhone-Usage)
 
-If you want to customize the result HTML: [Result HTML Customization](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/Result-HTML-Customization)
+If you want to customize the result HTML: [Result HTML Customization](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/Result-HTML-Customization-(Docs-In-Progress))
