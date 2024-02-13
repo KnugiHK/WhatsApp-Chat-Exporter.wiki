@@ -3,7 +3,7 @@
 # Date Filters
 The exporter currently supports three date filters, namely, between, before, and after. All date filters are inclusive.
 
-## Format
+## Usage
 The option takes keywords to identify the type and therefore the format must be followed:
 
 * Between filter keyword: ` - `, and the format is `<date> - <date>`
