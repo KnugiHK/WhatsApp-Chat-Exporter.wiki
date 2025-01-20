@@ -1,5 +1,3 @@
-# Not yet released
-
 # Date Filters
 The exporter currently supports three date filters, namely, between, before, and after. All date filters are inclusive.
 
