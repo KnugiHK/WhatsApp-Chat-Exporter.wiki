@@ -1,3 +1,5 @@
+This page provides detailed instructions on how to use the exporter tool to filter and export messages based on dates and specific chat criteria. The exporter supports two main types of filters for now: Date Filters and Chat Filters. These filters help you tailor the export to include or exclude messages based on the date range or specific correspondents involved in the conversations.
+
 # Date Filters
 The exporter currently supports three date filters, namely, between, before, and after. All date filters are inclusive.
 
