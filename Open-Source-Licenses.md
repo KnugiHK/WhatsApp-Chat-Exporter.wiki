@@ -1,4 +1,4 @@
-The Whatsapp Chat Exporter is licensed under the MIT license. For more information, refer to the file LICENSE.
+The Whatsapp Chat Exporter is licensed under the MIT license. For more information, refer to the file [`LICENSE`](https://github.com/KnugiHK/WhatsApp-Chat-Exporter/blob/main/LICENSE).
 
 Whatsapp Chat Exporter incorporates code from other projects, governed by their respective open-source license. The copyright and license details are provided below to adhere to their terms.
 
@@ -24,7 +24,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN     
 THE SOFTWARE.                                                                 
 
-## Django (No longer applicable since 0.13.0rc1)
+## Django (Applicable to < 0.13.0rc1)
 
 Copyright (c) Django Software Foundation and individual contributors.
 All rights reserved.
