@@ -19,6 +19,3 @@ Now, for usage on Android: [Android Usage](https://github.com/KnugiHK/Whatsapp-C
 For usage on iOS/iPadOS: [iOS Usage](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/iPhone-Usage)
 
 If you want to customize the result HTML: [Result HTML Customization](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/Result-HTML-Customization-(Docs-In-Progress))
-
-> [!NOTE]
-> If you want to use the old release (< 0.5) of the exporter, please follow the [old usage guide](https://github.com/KnugiHK/Whatsapp-Chat-Exporter/wiki/Old-Usage#usage).
