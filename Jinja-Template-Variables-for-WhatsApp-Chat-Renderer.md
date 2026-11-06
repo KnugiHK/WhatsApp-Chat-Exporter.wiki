@@ -45,7 +45,7 @@ Each item in the `msgs` list is a dictionary representing a message. These field
 | `received_timestamp` | `str`              | When the message was received (format: `%Y/%m/%d %H:%M`).                 |
 | `read_timestamp`     | `str`              | When the message was read (format: `%Y/%m/%d %H:%M`).                     |
 | `message_type`       | `int` \| `None`    | Optional message type identifier.                                         |
-| `safe`               | `bool`             | Whether the message is safe for direct rendering (without sanitization).  |
+| `safe`               | `bool`             | Whether the message is safe for direct rendering (deprecated).            |
 | `thumb`              | `str` \| `None`    | Android-specific thumbnail (for stickers/media).                          |
 | `sticker`            | `bool`             | Whether this message is a sticker.                                        |
 
