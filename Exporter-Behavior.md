@@ -2,7 +2,9 @@ This page documents specific design decisions and expected behaviors maintained 
 
 ---
 
-## Media Paths & `<base href>` Resolution (#260)
+## Media Paths & `<base href>` Resolution ([#260](https://github.com/KnugiHK/WhatsApp-Chat-Exporter/issues/260))
+
+
 
 To ensure media links (`<img>`, `<video>`, `<audio>`, and file attachments) resolve reliably across Windows, macOS, and Linux—while supporting both portable exports and external media directories—the exporter separates the base directory (`<base href>`) from the relative file path (`src` / `href`).
 
